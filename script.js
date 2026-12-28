@@ -2008,7 +2008,7 @@ document.addEventListener('DOMContentLoaded', initCounters);
 
 // --- PASTE AT THE VERY BOTTOM OF script.js ---
 async function sendTelegramOrder(order) {
-  const BOT_TOKEN = "YOUR_NEW_BOT_TOKEN"; // Replace with your revoked/new token from @BotFather
+  const BOT_TOKEN = "9133003796:AAGxEQixf_C4xjnk5nNUF4SMUtd6Q01ANGk"; // Replace with your revoked/new token from @BotFather
   const CHAT_ID = "9133013060";
 
   const message = `
