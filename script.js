@@ -182,6 +182,11 @@ review_not_verified: 'We couldn\'t verify a purchase of this product with that p
     p_watches_8_name: 'Riversong Motive 6 Pro', p_watches_8_desc: 'Smartwatch with a 1.83-inch full touch display and Bluetooth calling. Over 100 sport modes plus blood oxygen monitoring.',
     p_watches_9_name: 'Kieslect Elfin', p_watches_9_desc: 'Ultra-thin 6mm smartwatch with a 1.32-inch HD AMOLED display. AI-powered, customizable watch faces for a personal look.',
     p_watches_10_name: 'Kieslect Lora 3', p_watches_10_desc: 'Ultra-thin metal smartwatch with a fashion-forward design for everyday wear. 24-hour health monitoring with one-touch Bluetooth calling.',
+        p_watches_11_name: 'Oraimo Watch 5 Lite Free Fire Edition', p_watches_11_desc: 'Special Free Fire edition smartwatch with exclusive gaming design. 2.01-inch HD screen with up to 7 days of usage time.',
+    p_watches_12_name: 'Oraimo Watch 5 Lite', p_watches_12_desc: 'Smartwatch with a 2.01-inch HD touch screen and wireless HD calling. 105 sports modes, heart rate and blood oxygen monitoring, up to 7 days of use.',
+    p_watches_13_name: 'Oraimo Watch 6 Pro', p_watches_13_desc: 'Smartwatch with a metal body, curved glass and AI-generated watch faces. Wireless HD calling, IP68 waterproof, includes a free extra strap.',
+    p_watches_14_name: 'Kieslect Pura 3', p_watches_14_desc: 'Elegant smartwatch with a metal design and a 1.19-inch HD AMOLED display. NFC door access for everyday convenience.',
+    p_watches_15_name: 'Kieslect Balance 3 Pro', p_watches_15_desc: 'Smartwatch with a ChatGPT-powered voice assistant and AI watch faces. NFC door access in a sleek everyday design.',
     /* ── SHOP PRODUCTS: BEAUTY & CARE ── */
     p_beauty_1_name: 'Braun Silk-épil 5 SensoSmart Epilator', p_beauty_1_desc: 'Wet and dry epilator with SensoSmart technology for gentle hair removal. Extra soft epilation keeps skin smooth for up to 4 weeks, includes 2 extra attachments.',
     p_beauty_2_name: 'Sokany Ceramic Hair Straightener SK-993', p_beauty_2_desc: 'Wet and dry hair straightener with ceramic and nano silver plates. Heats up to 750°F for professional salon-style results.',
@@ -413,6 +418,11 @@ review_not_verified: 'Nous n\'avons pas pu vérifier d\'achat de ce produit avec
     p_watches_8_name: 'Riversong Motive 6 Pro', p_watches_8_desc: 'Montre connectée avec écran tactile complet de 1,83 pouce et appels Bluetooth. Plus de 100 modes sportifs et suivi du taux d\'oxygène dans le sang.',
     p_watches_9_name: 'Kieslect Elfin', p_watches_9_desc: 'Montre connectée ultra-fine de 6 mm avec écran AMOLED HD de 1,32 pouce. Cadrans personnalisables grâce à l\'intelligence artificielle pour un look unique.',
     p_watches_10_name: 'Kieslect Lora 3', p_watches_10_desc: 'Montre connectée métallique ultra-fine au design tendance pour un usage quotidien. Suivi de santé 24h/24 avec appels Bluetooth en une touche.',
+        p_watches_11_name: 'Oraimo Watch 5 Lite Édition Free Fire', p_watches_11_desc: 'Montre connectée édition spéciale Free Fire au design gaming exclusif. Écran HD de 2,01 pouces avec jusqu\'à 7 jours d\'autonomie.',
+    p_watches_12_name: 'Oraimo Watch 5 Lite', p_watches_12_desc: 'Montre connectée avec écran tactile HD de 2,01 pouces et appels HD sans fil. 105 modes sportifs, suivi du rythme cardiaque et de l\'oxygène sanguin, jusqu\'à 7 jours d\'utilisation.',
+    p_watches_13_name: 'Oraimo Watch 6 Pro', p_watches_13_desc: 'Montre connectée avec boîtier en métal, verre incurvé et cadrans générés par IA. Appels HD sans fil, étanche IP68, bracelet supplémentaire offert.',
+    p_watches_14_name: 'Kieslect Pura 3', p_watches_14_desc: 'Montre connectée élégante au design métallique avec écran AMOLED HD de 1,19 pouce. Accès NFC aux portes pour plus de praticité au quotidien.',
+    p_watches_15_name: 'Kieslect Balance 3 Pro', p_watches_15_desc: 'Montre connectée avec assistant vocal basé sur ChatGPT et cadrans IA. Accès NFC aux portes dans un design élégant pour tous les jours.',
     /* ── SHOP PRODUCTS: BEAUTY & CARE ── */
     p_beauty_1_name: 'Braun Silk-épil 5 SensoSmart Épilateur', p_beauty_1_desc: 'Épilateur usage sec et humide avec technologie SensoSmart pour une épilation en douceur. Une épilation extra-douce qui garde la peau lisse jusqu\'à 4 semaines, avec 2 accessoires supplémentaires inclus.',
     p_beauty_2_name: 'Sokany Lisseur Céramique SK-993', p_beauty_2_desc: 'Lisseur usage sec et humide avec plaques en céramique et nano-argent. Chauffe jusqu\'à 400°C pour un résultat digne d\'un salon professionnel.',
@@ -644,6 +654,11 @@ review_not_verified: 'لم نتمكن من التحقق من شراء هذا ا�
     p_watches_8_name: 'Riversong Motive 6 Pro', p_watches_8_desc: 'ساعة ذكية بشاشة لمس كاملة مقاس 1.83 إنش ومكالمات بلوتوث. أكثر من 100 وضع رياضي بالإضافة إلى قياس نسبة الأكسجين في الدم.',
     p_watches_9_name: 'Kieslect Elfin', p_watches_9_desc: 'ساعة ذكية فائقة النحافة بسمك 6mm وشاشة AMOLED بدقة HD مقاس 1.32 إنش. أوجه ساعة قابلة للتخصيص بالذكاء الاصطناعي لمظهر شخصي مميز.',
     p_watches_10_name: 'Kieslect Lora 3', p_watches_10_desc: 'ساعة ذكية معدنية فائقة النحافة بتصميم عصري للاستخدام اليومي. مراقبة صحية على مدار 24 ساعة مع مكالمات بلوتوث بلمسة واحدة.',
+        p_watches_11_name: 'Oraimo Watch 5 Lite إصدار Free Fire', p_watches_11_desc: 'ساعة ذكية بإصدار خاص Free Fire بتصميم ألعاب حصري. شاشة HD مقاس 2.01 بوصة مع استخدام يصل إلى 7 أيام.',
+    p_watches_12_name: 'Oraimo Watch 5 Lite', p_watches_12_desc: 'ساعة ذكية بشاشة لمس HD مقاس 2.01 بوصة ومكالمات HD لاسلكية. 105 أوضاع رياضية، مراقبة نبض القلب والأكسجين في الدم، واستخدام يصل إلى 7 أيام.',
+    p_watches_13_name: 'Oraimo Watch 6 Pro', p_watches_13_desc: 'ساعة ذكية بهيكل معدني وزجاج منحني وواجهات مولدة بالذكاء الاصطناعي. مكالمات HD لاسلكية، مقاومة للماء IP68، مع حزام إضافي مجاني.',
+    p_watches_14_name: 'Kieslect Pura 3', p_watches_14_desc: 'ساعة ذكية أنيقة بتصميم معدني وشاشة AMOLED HD مقاس 1.19 بوصة. ميزة فتح الأبواب عبر NFC لراحة يومية.',
+    p_watches_15_name: 'Kieslect Balance 3 Pro', p_watches_15_desc: 'ساعة ذكية بمساعد صوتي مدعوم بـ ChatGPT وواجهات ذكاء اصطناعي. ميزة فتح الأبواب عبر NFC بتصميم أنيق للاستخدام اليومي.',
     /* ── SHOP PRODUCTS: BEAUTY & CARE ── */
     p_beauty_1_name: 'Braun Silk-épil 5 SensoSmart جهاز إزالة الشعر', p_beauty_1_desc: 'جهاز إزالة شعر للاستخدام الجاف والمبلل بتقنية SensoSmart لإزالة شعر لطيفة. إزالة فائقة النعومة تحافظ على نعومة البشرة حتى 4 أسابيع، مع ملحقين إضافيين.',
     p_beauty_2_name: 'Sokany مكواة فرد شعر سيراميك SK-993', p_beauty_2_desc: 'مكواة فرد شعر للاستخدام الجاف والمبلل بألواح سيراميك ونانو فضة. تسخن حتى 400°C لنتيجة احترافية بمستوى الصالونات.',
@@ -1135,11 +1150,12 @@ let selectedRating = 0;
 document.addEventListener('DOMContentLoaded', () => {
      document.querySelectorAll('.shop-card').forEach(card => {
     card.style.cursor = 'pointer';
-    card.addEventListener('click', (e) => {
+        card.addEventListener('click', (e) => {
       if (allowDirectClick) return;
       if (window.bestsellersJustDragged) return;
       e.stopPropagation();
       e.preventDefault();
+      if (card.classList.contains('sold-out')) return;
       goToProductPage(card);
     }, true);
   });
@@ -1542,6 +1558,13 @@ async function confirmOrder() {
   }).toString();
   try {
     await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    await sendTelegramOrder({
+      name,
+      phone,
+      city,
+      items: `${currentOrder.qty}x ${currentOrder.name}`,
+      total: String(grandTotal)
+    });
   } catch (err) {
     if (confirmBtn) { confirmBtn.textContent = 'Confirm Order →'; confirmBtn.disabled = false; }
     alert('Connection error. Please try again or contact us on WhatsApp.');
@@ -1872,6 +1895,11 @@ const PRODUCTS = [
   { name: 'Riversong Motive 6 Pro', name_fr: 'Riversong Motive 6 Pro', name_ar: 'Riversong Motive 6 Pro', price: '499', cat: 'watches', img: 'IMAGES/motive 6 pro.png' },
   { name: 'Kieslect Elfin', name_fr: 'Kieslect Elfin', name_ar: 'Kieslect Elfin', price: '389', cat: 'watches', img: 'IMAGES/ks elfin.png' },
   { name: 'Kieslect Lora 3', name_fr: 'Kieslect Lora 3', name_ar: 'Kieslect Lora 3', price: '649', cat: 'watches', img: 'IMAGES/ks lora3.png' },
+    { name: 'Oraimo Watch 5 Lite Free Fire Edition', name_fr: 'Oraimo Watch 5 Lite Édition Free Fire', name_ar: 'Oraimo Watch 5 Lite إصدار Free Fire', price: 'PRICE', cat: 'watches', img: 'IMAGES/oraimo watch5 lite freefire.jpeg' },
+  { name: 'Oraimo Watch 5 Lite', name_fr: 'Oraimo Watch 5 Lite', name_ar: 'Oraimo Watch 5 Lite', price: 'PRICE', cat: 'watches', img: 'IMAGES/oraimo watch5 lite.jpeg' },
+  { name: 'Oraimo Watch 6 Pro', name_fr: 'Oraimo Watch 6 Pro', name_ar: 'Oraimo Watch 6 Pro', price: 'PRICE', cat: 'watches', img: 'IMAGES/oraimo watch6 pro.jpeg' },
+  { name: 'Kieslect Pura 3', name_fr: 'Kieslect Pura 3', name_ar: 'Kieslect Pura 3', price: 'PRICE', cat: 'watches', img: 'IMAGES/kieslect pura3.jpeg' },
+  { name: 'Kieslect Balance 3 Pro', name_fr: 'Kieslect Balance 3 Pro', name_ar: 'Kieslect Balance 3 Pro', price: 'PRICE', cat: 'watches', img: 'IMAGES/kieslect balance3pro.jpeg' },
   { name: 'Braun Silk-épil 5 SensoSmart Epilator', name_fr: 'Braun Silk-épil 5 SensoSmart Épilateur', name_ar: 'Braun Silk-épil 5 SensoSmart جهاز إزالة الشعر', price: '449', cat: 'beauty', img: 'IMAGES/Braun epil 5.png' },
   { name: 'Sokany Ceramic Hair Straightener SK-993', name_fr: 'Sokany Lisseur Céramique SK-993', name_ar: 'Sokany مكواة فرد شعر سيراميك SK-993', price: '199', cat: 'beauty', img: 'IMAGES/lisseur sokany.png' },
   { name: 'DSP Steam Lustre Styler 10242', name_fr: 'DSP Lisseur Vapeur Lustre 10242', name_ar: 'DSP مكواة بخار لامعة 10242', price: '349', cat: 'beauty', img: 'IMAGES/dsp lisseur.png' },
@@ -1977,3 +2005,38 @@ function initCounters() {
 }
 
 document.addEventListener('DOMContentLoaded', initCounters);
+
+// --- PASTE AT THE VERY BOTTOM OF script.js ---
+async function sendTelegramOrder(order) {
+  const BOT_TOKEN = "YOUR_NEW_BOT_TOKEN"; // Replace with your revoked/new token from @BotFather
+  const CHAT_ID = "9133013060";
+
+  const message = `
+🛒 <b>NEW ORDER - Electro Badr</b>
+━━━━━━━━━━━━━━━━━━
+👤 <b>Customer:</b> ${order.name}
+📞 <b>Phone:</b> ${order.phone}
+📍 <b>City:</b> ${order.city}
+📦 <b>Items:</b>
+${order.items}
+💰 <b>Total:</b> ${order.total} MAD
+  `.trim();
+
+  const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+
+  try {
+    const response = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        chat_id: CHAT_ID,
+        text: message,
+        parse_mode: "HTML"
+      })
+    });
+    return response.ok;
+  } catch (err) {
+    console.error("Telegram notification failed:", err);
+    return false;
+  }
+}
