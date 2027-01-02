@@ -194,6 +194,7 @@ review_not_verified: 'We couldn\'t verify a purchase of this product with that p
     p_beauty_4_name: 'Enzo Professional One-Step Volumiser PLUS', p_beauty_4_desc: 'Hot air styling brush that dries and volumizes hair in one step. Multiple heat settings with a cool shot to lock in your style.',
     p_beauty_5_name: 'Enzo Professional 2-in-1 Magic Brush', p_beauty_5_desc: 'Dries and straightens hair at the same time with a rotating brush design. Comes with a travel case for easy storage.',
     p_beauty_6_name: 'BaByliss 19mm Curling Tong', p_beauty_6_desc: '19mm barrel curling iron for long-lasting, defined curls and waves. Controlled heat up to 210°C for optimum styling.',
+    p_beauty_7_name: 'Philips Epilator Series 2000', p_beauty_7_desc: 'Corded epilator for body and legs offering gentle hair removal and smooth skin for up to 4 weeks. Compact ergonomic design with a washable epilation head for easy cleaning. Includes a cleaning brush.',
     /* ── SHOP PRODUCTS: MEN'S GROOMING ── */
     p_grooming_1_name: 'Kemei 1677 Beard Trimmer', p_grooming_1_desc: 'Precision beard trimmer with 0-7mm length settings. Self-sharpening blades stay sharp with regular use. USB-C charging delivers up to 4 hours of runtime.',
     p_grooming_2_name: 'Philips One Blade 360', p_grooming_2_desc: 'Rotary shaver with 3D floating heads for a close shave. Works wet or dry, with a pop-up trimmer for detailing. Single charge delivers up to 60 minutes of use.',
@@ -204,6 +205,10 @@ review_not_verified: 'We couldn\'t verify a purchase of this product with that p
     p_grooming_7_name: 'Kemei KM-2024 Foil Shaver', p_grooming_7_desc: 'Classic reciprocating foil shaver with a double foil head for a sharp, close shave. Swing head design pivots 12° for smooth contouring. IPX4 waterproof with USB charging and a travel lock for safe packing.',
     p_grooming_8_name: 'Philips OneBlade Intimate Trimmer', p_grooming_8_desc: 'Intimate area shaver and trimmer with a SkinProtect blade designed for extra gentleness. Includes a trimming comb for length control and an exfoliating glove for smoother results.',
     p_grooming_9_name: 'Kemei KM-277 3-in-1 Grooming Kit', p_grooming_9_desc: '3-in-1 grooming kit covering hair, face, and body in one device. Includes a nose and ear trimmer attachment plus a body shaving head. USB rechargeable with a professional dual-use blade.',
+    p_grooming_10_name: 'Kemei KM-1903 Body Hair Trimmer', p_grooming_10_desc: 'Body and hair trimmer with a dual-sided stainless steel blade for smooth, comfortable shaving. IPX5 waterproof for wet and dry use, with an LCD battery display and travel lock. USB-C charging delivers up to 60 minutes of runtime, includes 4 guide combs.',
+    p_grooming_11_name: 'Kemei KM-1890 Professional Hair Clipper', p_grooming_11_desc: 'Professional hair clipper powered by a 9000RPM high-speed motor and powder metallurgy stainless steel blade. Built-in 2000mAh rechargeable battery with an LCD display showing battery level. Includes 6 guide combs for precise cuts.',
+    p_grooming_12_name: 'Philips OneBlade Replacement Blades', p_grooming_12_desc: 'Original Philips OneBlade dual-sided stainless steel replacement blades for trimming, edging, and shaving any hair length. Works wet or dry, with each blade lasting up to 4 months of regular use. Compatible with Philips OneBlade handles.',
+    p_grooming_13_name: 'BaByliss Men E650E Nose & Ear Trimmer', p_grooming_13_desc: 'Compact nose and ear trimmer with a safe circular stainless steel cutting system for fast, comfortable trimming. Features a removable head that washes easily under water. Cordless operation powered by 1 AA battery, with a protective cap included.',
     /* ── SHOP PRODUCTS: CLOCKS & ALARMS ── */
     p_wallwatch_1_name: 'Rhythm Quartz Alarm Clock (Gold)', p_wallwatch_1_desc: 'Quartz alarm clock with glow-in-the-dark numbers and hands. Compact bedside design with a simple on/off alarm switch.',
     p_wallwatch_2_name: 'Rhythm Quartz Alarm Clock (Black)', p_wallwatch_2_desc: 'Quartz alarm clock with glow-in-the-dark numbers and hands. Compact bedside design with a simple on/off alarm switch.',
@@ -221,6 +226,7 @@ review_not_verified: 'We couldn\'t verify a purchase of this product with that p
     p_phones_8_name: 'Oraimo lightning charger 20w', p_phones_8_desc: 'Reliable 24W charger with charging cable included. Fast, safe, and efficient power delivery. Ideal for daily charging needs.',
     p_phones_9_name: 'Dinex 4OW type C adapter', p_phones_9_desc: 'Compact 40W fast charger for everyday use. Delivers safe and stable charging performance. Compatible with USB-C devices.',
     p_phones_10_name: 'Plokama tripod and selfie stick', p_phones_10_desc: 'Stable and lightweight tripod for photos and videos. Adjustable height with a 360° rotating head. Perfect for cameras and smartphones.',
+    p_phones_11_name: 'DJI Osmo Mobile SE', p_phones_11_desc: 'Foldable 3-axis smartphone gimbal with magnetic quick-release clamp. Features ActiveTrack subject tracking and up to 8 hours of battery life. Compact and portable for smooth photos and videos.',
     /* ── SHOP PRODUCTS: ANDROID BOXES ── */
     p_android_1_name: 'D-Plus D96 AndroidTV Box', p_android_1_desc: 'Android 14 TV box with 8K Ultra HD output and Wi-Fi 6. Built-in Google Assistant with Netflix, YouTube, and Prime Video support.',
     p_android_2_name: 'Xiaomi Smart TV Stick 4K', p_android_2_desc: 'Compact 4K Android TV stick with Google Assistant built in. Comes with Netflix, Prime Video, and YouTube preinstalled.',
@@ -430,6 +436,7 @@ review_not_verified: 'Nous n\'avons pas pu vérifier d\'achat de ce produit avec
     p_beauty_4_name: 'Enzo Professional Brosse Volumisante Une Étape PLUS', p_beauty_4_desc: 'Brosse soufflante qui sèche et donne du volume aux cheveux en une seule étape. Plusieurs niveaux de chaleur avec fonction air froid pour fixer la coiffure.',
     p_beauty_5_name: 'Enzo Professional Brosse Magique 2-en-1', p_beauty_5_desc: 'Sèche et lisse les cheveux en même temps grâce à une brosse rotative. Livrée avec une pochette de voyage pour un rangement facile.',
     p_beauty_6_name: 'BaByliss Fer à Boucler 19mm', p_beauty_6_desc: 'Fer à boucler de 19 mm pour des boucles et ondulations définies et longue tenue. Chaleur contrôlée jusqu\'à 210°C pour une coiffure optimale.',
+    p_beauty_7_name: 'Philips Épilateur Série 2000', p_beauty_7_desc: 'Épilateur filaire pour le corps et les jambes offrant une peau lisse jusqu\'à 4 semaines. Format compact et ergonomique avec tête lavable pour un nettoyage facile. Livré avec une brosse de nettoyage.',
     /* ── SHOP PRODUCTS: MEN'S GROOMING ── */
     p_grooming_1_name: 'Tondeuse Barbe Kemei 1677', p_grooming_1_desc: 'Tondeuse à barbe de précision avec réglages de longueur de 0 à 7 mm. Lames auto-affûtantes qui restent tranchantes avec un usage régulier. Charge USB-C offrant jusqu\'à 4 heures d\'autonomie.',
     p_grooming_2_name: 'Philips One Blade 360', p_grooming_2_desc: 'Rasoir rotatif à têtes flottantes 3D pour un rasage de près. Utilisation à sec ou humide, avec tondeuse escamotable pour les finitions. Une charge complète offre jusqu\'à 60 minutes d\'utilisation.',
@@ -440,6 +447,10 @@ review_not_verified: 'Nous n\'avons pas pu vérifier d\'achat de ce produit avec
     p_grooming_7_name: 'Kemei KM-2024 Rasoir à Grille', p_grooming_7_desc: 'Rasoir à grille classique avec double grille pour un rasage net et précis. Tête pivotante à 12° pour un contournage en douceur. Étanche IPX4 avec charge USB et verrouillage de voyage pour un rangement sûr.',
     p_grooming_8_name: 'Philips OneBlade Tondeuse Intime', p_grooming_8_desc: 'Rasoir et tondeuse pour zones intimes avec lame SkinProtect conçue pour une douceur supplémentaire. Comprend un peigne de coupe pour contrôler la longueur et un gant exfoliant pour un résultat plus lisse.',
     p_grooming_9_name: 'Kemei KM-277 Kit de Toilettage 3-en-1', p_grooming_9_desc: 'Kit de toilettage 3-en-1 couvrant les cheveux, le visage et le corps en un seul appareil. Comprend un embout tondeuse nez et oreilles ainsi qu\'une tête de rasage corporel. Rechargeable par USB avec une lame professionnelle à double usage.',
+    p_grooming_10_name: 'Kemei KM-1903 Tondeuse Corps et Cheveux', p_grooming_10_desc: 'Tondeuse corps et cheveux avec double lame flottante en acier inoxydable. Étanche IPX5 pour une utilisation à sec ou sous l\'eau, avec écran LCD et verrouillage de voyage. Charge USB-C offrant jusqu\'à 60 minutes d\'autonomie, livrée avec 4 sabots.',
+    p_grooming_11_name: 'Kemei KM-1890 Tondeuse Professionnelle', p_grooming_11_desc: 'Tondeuse à cheveux professionnelle équipée d\'un moteur ultra-rapide 9000 TR/MIN et d\'une lame en acier issu de la métallurgie des poudres. Batterie rechargeable 2000mAh avec écran LCD affichant le niveau de batterie. Livrée avec 6 sabots de guidage pour des coupes précises.',
+    p_grooming_12_name: 'Philips OneBlade Lames de Rechange', p_grooming_12_desc: 'Lames de rechange Philips OneBlade double face en acier inoxydable pour tailler, définir les contours et raser toutes les longueurs. Utilisation à sec ou humide, chaque lame dure jusqu\'à 4 mois d\'utilisation régulière. Compatibles avec les manches Philips OneBlade.',
+    p_grooming_13_name: 'BaByliss Men E650E Tondeuse Nez et Oreilles', p_grooming_13_desc: 'Tondeuse nez et oreilles compacte dotée d\'un système de coupe circulaire sécurisé en acier inoxydable pour une coupe rapide et confortable. Tête amovible lavable sous l\'eau pour un entretien facile. Fonctionne sans fil avec 1 pile AA, livrée avec un bouchon de protection.',
     /* ── SHOP PRODUCTS: CLOCKS & ALARMS ── */
     p_wallwatch_1_name: 'Rhythm Réveil à Quartz (Doré)', p_wallwatch_1_desc: 'Réveil à quartz avec chiffres et aiguilles phosphorescents. Design compact pour la table de chevet avec interrupteur d\'alarme simple marche/arrêt.',
     p_wallwatch_2_name: 'Rhythm Réveil à Quartz (Noir)', p_wallwatch_2_desc: 'Réveil à quartz avec chiffres et aiguilles phosphorescents. Design compact pour la table de chevet avec interrupteur d\'alarme simple marche/arrêt.',
@@ -457,6 +468,7 @@ review_not_verified: 'Nous n\'avons pas pu vérifier d\'achat de ce produit avec
     p_phones_8_name: 'Oraimo Chargeur Lightning 20W', p_phones_8_desc: 'Chargeur fiable 24 W avec câble de charge inclus. Alimentation rapide, sûre et efficace. Idéal pour les besoins de charge quotidiens.',
     p_phones_9_name: 'Dinex Adaptateur Type C 4OW', p_phones_9_desc: 'Chargeur rapide compact 40 W pour un usage quotidien. Offre une charge sûre et stable. Compatible avec les appareils USB-C.',
     p_phones_10_name: 'Plokama Trépied et Perche à Selfie', p_phones_10_desc: 'Trépied stable et léger pour photos et vidéos. Hauteur réglable avec tête rotative à 360°. Parfait pour appareils photo et smartphones.',
+    p_phones_11_name: 'DJI Osmo Mobile SE', p_phones_11_desc: 'Stabilisateur smartphone pliable 3 axes avec pince magnétique à fixation rapide. Suivi intelligent ActiveTrack et jusqu\'à 8 heures d\'autonomie. Compact et portable pour des photos et vidéos fluides.',
     /* ── SHOP PRODUCTS: ANDROID BOXES ── */
     p_android_1_name: 'D-Plus D96 Boîtier AndroidTV', p_android_1_desc: 'Boîtier TV Android 14 avec sortie 8K Ultra HD et Wi-Fi 6. Google Assistant intégré, compatible Netflix, YouTube et Prime Video.',
     p_android_2_name: 'Xiaomi Clé TV Intelligente 4K', p_android_2_desc: 'Clé TV Android 4K compacte avec Google Assistant intégré. Livrée avec Netflix, Prime Video et YouTube préinstallés.',
@@ -666,6 +678,7 @@ review_not_verified: 'لم نتمكن من التحقق من شراء هذا ا�
     p_beauty_4_name: 'Enzo Professional فرشاة تصفيف ومنح حجم بخطوة واحدة PLUS', p_beauty_4_desc: 'فرشاة تصفيف بالهواء الساخن تجفف الشعر وتمنحه الحجم في خطوة واحدة. إعدادات حرارة متعددة مع نفخة هواء بارد لتثبيت التسريحة.',
     p_beauty_5_name: 'Enzo Professional فرشاة سحرية 2 في 1', p_beauty_5_desc: 'تجفف الشعر وتفرده في آن واحد بفضل فرشاة دوارة. تأتي مع حقيبة سفر لسهولة التخزين.',
     p_beauty_6_name: 'BaByliss مكواة تجعيد 19mm', p_beauty_6_desc: 'مكواة تجعيد بقطر 19mm لتجعيدات وموجات محددة وطويلة الثبات. حرارة متحكم بها حتى 210°C لتصفيف مثالي.',
+    p_beauty_7_name: 'Philips جهاز إزالة الشعر السلسلة 2000', p_beauty_7_desc: 'جهاز إزالة شعر سلكي للجسم والساقين يمنحك بشرة ناعمة تدوم حتى 4 أسابيع. تصميم مضغوط ومريح مع رأس قابل للغسل لسهولة التنظيف. يأتي مع فرشاة تنظيف.',
     /* ── SHOP PRODUCTS: MEN'S GROOMING ── */
     p_grooming_1_name: 'ماكينة حلاقة اللحية Kemei 1677', p_grooming_1_desc: 'ماكينة حلاقة لحية دقيقة بإعدادات طول من 0 إلى 7mm. شفرات ذاتية الشحذ تحافظ على حدتها مع الاستخدام المنتظم. شحن عبر USB-C يوفر حتى 4 ساعات من الاستخدام.',
     p_grooming_2_name: 'Philips One Blade 360', p_grooming_2_desc: 'ماكينة حلاقة دوارة برؤوس عائمة ثلاثية الأبعاد لحلاقة قريبة من الجلد. للاستخدام الجاف أو المبلل، مع مقص تشذيب قابل للطي للتفاصيل الدقيقة. شحنة واحدة توفر حتى 60 دقيقة من الاستخدام.',
@@ -676,6 +689,10 @@ review_not_verified: 'لم نتمكن من التحقق من شراء هذا ا�
     p_grooming_7_name: 'Kemei KM-2024 ماكينة حلاقة بشبكة', p_grooming_7_desc: 'ماكينة حلاقة كلاسيكية بشبكة مزدوجة لحلاقة حادة وقريبة من الجلد. تصميم الرأس المتأرجح بزاوية 12° لتحديد سلس. مقاومة للماء IPX4 مع شحن USB وقفل سفر للحزم الآمن.',
     p_grooming_8_name: 'Philips OneBlade ماكينة تشذيب للمناطق الحساسة', p_grooming_8_desc: 'ماكينة حلاقة وتشذيب للمناطق الحساسة بشفرة SkinProtect المصممة لمزيد من اللطف. تشمل مشط تحكم في الطول وقفاز تقشير لنتيجة أكثر نعومة.',
     p_grooming_9_name: 'Kemei KM-277 طقم عناية 3 في 1', p_grooming_9_desc: 'طقم عناية 3 في 1 يغطي الشعر والوجه والجسم في جهاز واحد. يشمل ملحق تشذيب الأنف والأذن بالإضافة إلى رأس حلاقة للجسم. قابل لإعادة الشحن عبر USB بشفرة احترافية مزدوجة الاستخدام.',
+    p_grooming_10_name: 'Kemei KM-1903 ماكينة تشذيب للجسم والشعر', p_grooming_10_desc: 'ماكينة تشذيب للجسم والشعر بشفرة مزدوجة من الفولاذ المقاوم للصدأ لحلاقة ناعمة ومريحة. مقاومة للماء بمعيار IPX5 للاستخدام الجاف والمبلل، مع شاشة LCD وقفل سفر. شحن USB-C يوفر حتى 60 دقيقة من الاستخدام، وتشمل 4 أمشاط توجيه.',
+    p_grooming_11_name: 'Kemei KM-1890 ماكينة حلاقة شعر احترافية', p_grooming_11_desc: 'ماكينة حلاقة شعر احترافية بمحرك فائق السرعة 9000 دورة في الدقيقة وشفرة فولاذية دقيقة. بطارية قابلة لإعادة الشحن بسعة 2000mAh مع شاشة LCD تعرض مستوى البطارية. تأتي مع 6 أمشاط توجيه لقص دقيق.',
+    p_grooming_12_name: 'Philips OneBlade شفرات بديلة', p_grooming_12_desc: 'شفرات بديلة أصلية من Philips OneBlade من الفولاذ المقاوم للصدأ بوجهين للتشذيب والتحديد وحلاقة أي طول للشعر. مناسبة للاستخدام الجاف أو المبلل، وتدوم كل شفرة حتى 4 أشهر من الاستخدام المنتظم. متوافقة مع مقابض Philips OneBlade.',
+    p_grooming_13_name: 'BaByliss Men E650E ماكينة تشذيب الأنف والأذن', p_grooming_13_desc: 'ماكينة تشذيب مدمجة للأنف والأذن بنظام قص دائري آمن من الفولاذ المقاوم للصدأ لقص سريع ومريح. مزودة برأس قابل للفصل والغسل تحت الماء لسهولة التنظيف. تعمل لاسلكياً ببطارية AA واحدة وتأتي مع غطاء حماية.',
     /* ── SHOP PRODUCTS: CLOCKS & ALARMS ── */
     p_wallwatch_1_name: 'Rhythm منبه كوارتز (ذهبي)', p_wallwatch_1_desc: 'منبه بحركة الكوارتز بأرقام وعقارب مضيئة في الظلام. تصميم مضغوط لطاولة السرير مع مفتاح تشغيل وإيقاف بسيط للمنبه.',
     p_wallwatch_2_name: 'Rhythm منبه كوارتز (أسود)', p_wallwatch_2_desc: 'منبه بحركة الكوارتز بأرقام وعقارب مضيئة في الظلام. تصميم مضغوط لطاولة السرير مع مفتاح تشغيل وإيقاف بسيط للمنبه.',
@@ -693,6 +710,7 @@ review_not_verified: 'لم نتمكن من التحقق من شراء هذا ا�
     p_phones_8_name: 'Oraimo شاحن Lightning بقوة 20W', p_phones_8_desc: 'شاحن موثوق بقوة 24W مع كابل شحن مرفق. تزويد بالطاقة سريع وآمن وفعال. مثالي لاحتياجات الشحن اليومية.',
     p_phones_9_name: 'Dinex محول Type C طاقة 4OW', p_phones_9_desc: 'شاحن سريع مضغوط بقوة 40W للاستخدام اليومي. يوفر أداء شحن آمناً وثابتاً. متوافق مع أجهزة USB-C.',
     p_phones_10_name: 'Plokama حامل ثلاثي وعصا سيلفي', p_phones_10_desc: 'حامل ثلاثي القوائم ثابت وخفيف الوزن للصور والفيديوهات. ارتفاع قابل للتعديل برأس دوار 360°. مثالي للكاميرات والهواتف الذكية.',
+    p_phones_11_name: 'DJI Osmo Mobile SE', p_phones_11_desc: 'مثبت هاتف ذكي قابل للطي بثلاثة محاور مع مشبك مغناطيسي سريع التثبيت. يتميز بتتبع ذكي ActiveTrack وبطارية تدوم حتى 8 ساعات. مدمج ومحمول لصور وفيديوهات سلسة.',
     /* ── SHOP PRODUCTS: ANDROID BOXES ── */
     p_android_1_name: 'D-Plus D96 جهاز أندرويد تي في', p_android_1_desc: 'جهاز تلفاز أندرويد 14 بدقة 8K Ultra HD وواي فاي 6. مساعد جوجل مدمج، ويدعم Netflix وYouTube وPrime Video.',
     p_android_2_name: 'Xiaomi عصا تلفاز ذكية 4K', p_android_2_desc: 'عصا تلفاز أندرويد صغيرة بدقة 4K مع مساعد جوجل مدمج. تأتي مع تطبيقات Netflix وPrime Video وYouTube مثبتة مسبقاً.',
@@ -1906,6 +1924,7 @@ const PRODUCTS = [
   { name: 'Enzo Professional One-Step Volumiser PLUS', name_fr: 'Enzo Professional Brosse Volumisante Une Étape PLUS', name_ar: 'Enzo Professional فرشاة تصفيف ومنح حجم بخطوة واحدة PLUS', price: '299', cat: 'beauty', img: 'IMAGES/enzo bross.png' },
   { name: 'Enzo Professional 2-in-1 Magic Brush', name_fr: 'Enzo Professional Brosse Magique 2-en-1', name_ar: 'Enzo Professional فرشاة سحرية 2 في 1', price: '399', cat: 'beauty', img: 'IMAGES/enzo2in1.png' },
   { name: 'BaByliss 19mm Curling Tong', name_fr: 'BaByliss Fer à Boucler 19mm', name_ar: 'BaByliss مكواة تجعيد 19mm', price: '449', cat: 'beauty', img: 'IMAGES/babyliss curler.png' },
+ { name: 'Philips Epilator Series 2000', name_fr: 'Philips Épilateur Série 2000', name_ar: 'Philips جهاز إزالة الشعر السلسلة 2000', price: 'PRICE', cat: 'beauty', img: 'IMAGES/philips-epilator-2000.png' },
   { name: 'Tondeuse barbe Kemei 1677', name_fr: 'Tondeuse Barbe Kemei 1677', name_ar: 'ماكينة حلاقة اللحية Kemei 1677', price: '219', cat: 'grooming', img: 'IMAGES/tondeuse kemei.png' },
   { name: 'Philips One Blade 360', name_fr: 'Philips One Blade 360', name_ar: 'Philips One Blade 360', price: '649', cat: 'grooming', img: 'IMAGES/philis one blade 360 one of 1.png' },
   { name: 'Oraimo Electric Shaver', name_fr: 'Oraimo Rasoir Électrique', name_ar: 'Oraimo ماكينة حلاقة كهربائية', price: '299', cat: 'grooming', img: 'IMAGES/Rasoir Oraimo.png' },
@@ -1915,6 +1934,10 @@ const PRODUCTS = [
   { name: 'Kemei KM-2024 Foil Shaver', name_fr: 'Kemei KM-2024 Rasoir à Grille', name_ar: 'Kemei KM-2024 ماكينة حلاقة بشبكة', price: '249', cat: 'grooming', img: 'IMAGES/kemei shaving.png' },
   { name: 'Philips OneBlade Intimate Trimmer', name_fr: 'Philips OneBlade Tondeuse Intime', name_ar: 'Philips OneBlade ماكينة تشذيب للمناطق الحساسة', price: '799', cat: 'grooming', img: 'IMAGES/one blade intimate.png' },
   { name: 'Kemei KM-277 3-in-1 Grooming Kit', name_fr: 'Kemei KM-277 Kit de Toilettage 3-en-1', name_ar: 'Kemei KM-277 طقم عناية 3 في 1', price: '249', cat: 'grooming', img: 'IMAGES/kemei 3in1.png' },
+  { name: 'Kemei KM-1903 Body Hair Trimmer', name_fr: 'Kemei KM-1903 Tondeuse Corps et Cheveux', name_ar: 'Kemei KM-1903 ماكينة تشذيب للجسم والشعر', price: 'PRICE', cat: 'grooming', img: 'IMAGES/kemei-km1903.png' },
+  { name: 'Kemei KM-1890 Professional Hair Clipper', name_fr: 'Kemei KM-1890 Tondeuse Professionnelle', name_ar: 'Kemei KM-1890 ماكينة حلاقة شعر احترافية', price: 'PRICE', cat: 'grooming', img: 'IMAGES/kemei-km1890.png' },
+  { name: 'Philips OneBlade Replacement Blades 2-Pack', name_fr: 'Philips OneBlade Lames de Rechange', name_ar: 'Philips OneBlade شفرات بديلة', price: '399', cat: 'grooming', img: 'IMAGES/philips-oneblade-blades.png' },
+  { name: 'BaByliss Men E650E Nose & Ear Trimmer', name_fr: 'BaByliss Men E650E Tondeuse Nez et Oreilles', name_ar: 'BaByliss Men E650E ماكينة تشذيب الأنف والأذن', price: 'PRICE', cat: 'grooming', img: 'IMAGES/babyliss-e650e.png' },
   { name: 'Rhythm Quartz Alarm Clock (Gold)', name_fr: 'Rhythm Réveil à Quartz (Doré)', name_ar: 'Rhythm منبه كوارتز (ذهبي)', price: '179', cat: 'wallwatch', img: 'IMAGES/rhythmcra824.png' },
   { name: 'Rhythm Quartz Alarm Clock (Black)', name_fr: 'Rhythm Réveil à Quartz (Noir)', name_ar: 'Rhythm منبه كوارتز (أسود)', price: '199', cat: 'wallwatch', img: 'IMAGES/rythmcra829.png' },
   { name: 'Rhythm Alarm Clock (Blue)', name_fr: 'Rhythm Réveil (Bleu)', name_ar: 'Rhythm منبه (أزرق)', price: '189', cat: 'wallwatch', img: 'IMAGES/rhythmrev.jpeg' },
@@ -1930,6 +1953,7 @@ const PRODUCTS = [
   { name: 'Oraimo lightning charger 20w', name_fr: 'Oraimo Chargeur Lightning 20W', name_ar: 'Oraimo شاحن Lightning بقوة 20W', price: '79', cat: 'phones', img: 'IMAGES/oraimo lightning.png' },
   { name: 'Dinex 4OW type C adapter', name_fr: 'Dinex Adaptateur Type C 4OW', name_ar: 'Dinex محول Type C طاقة 4OW', price: '99', cat: 'phones', img: 'IMAGES/dinex type c adapter.png' },
   { name: 'Plokama tripod and selfie stick', name_fr: 'Plokama Trépied et Perche à Selfie', name_ar: 'Plokama حامل ثلاثي وعصا سيلفي', price: '299', cat: 'phones', img: 'IMAGES/tripod plokama.png' },
+  { name: 'DJI Osmo Mobile SE', name_fr: 'DJI Osmo Mobile SE', name_ar: 'DJI Osmo Mobile SE', price: '1000', cat: 'phones', img: 'IMAGES/dji-osmo-mobile-se.png' },
   { name: 'D-Plus D96 AndroidTV Box', name_fr: 'D-Plus D96 Boîtier AndroidTV', name_ar: 'D-Plus D96 جهاز أندرويد تي في', price: '449', cat: 'android', img: 'IMAGES/D96pluspro.png' },
   { name: 'Xiaomi Smart TV Stick 4K', name_fr: 'Xiaomi Clé TV Intelligente 4K', name_ar: 'Xiaomi عصا تلفاز ذكية 4K', price: '249', cat: 'android', img: 'IMAGES/xiaomi stick.png' },
   { name: 'Xiaomi TV Box S (3rd Gen)', name_fr: 'Xiaomi Boîtier TV S (3ème Génération)', name_ar: 'Xiaomi جهاز تلفاز TV S (الجيل الثالث)', price: '299', cat: 'android', img: 'IMAGES/xiaomi tv box s.png' },
